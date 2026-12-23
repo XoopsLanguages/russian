@@ -91,4 +91,5 @@ define('_MI_SYSTEM_MENUS_ACTIVE_DESC', 'Включить встроенную с
 // XOOPS 2.8.0
 define('_MI_SYSTEM_PREFERENCE_ACTIVE_LANGUAGES', 'Включить администрирование языков');
 define('_MI_SYSTEM_PREFERENCE_ACTIVE_LANGUAGES_DESC', 'Управляйте реестром локалей, языковыми пакетами, проверками работоспособности и переопределениями перевода сайта.');
+define('_MI_SYSTEM_PREFERENCE_BROWSER_LANGUAGE', 'Начинать на языке браузера');
 define('_MI_SYSTEM_BNAME14', 'Переключатель языка');
