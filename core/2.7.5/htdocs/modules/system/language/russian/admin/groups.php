@@ -26,7 +26,6 @@ define('_AM_SYSTEM_GROUPS_DELETE', 'Удалить группу');
 define('_AM_SYSTEM_GROUPS_DESCRIPTION', 'Описание группы');
 define('_AM_SYSTEM_GROUPS_EDIT', 'Редактировать группу');
 define('_AM_SYSTEM_GROUPS_ERROR_DELETE', 'Эту группу нельзя удалить');
-define('_AM_SYSTEM_GROUPS_Номер', 'ID');
 define('_AM_SYSTEM_GROUPS_NAME', 'Название группы');
 define('_AM_SYSTEM_GROUPS_NB_USERS_BY_GROUPS', 'Количество пользователей в группе');
 define('_AM_SYSTEM_GROUPS_NB_USERS_BY_GROUPS_USERS', '%s пользователь(ей)');
