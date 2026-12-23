@@ -39,3 +39,9 @@ define('_XOOPS_EDITOR_SCEDITOR_WIDTH_PROMPT', 'Ширина:');
 define('_XOOPS_EDITOR_SCEDITOR_HEIGHT_PROMPT', 'Высота:');
 define('_XOOPS_EDITOR_SCEDITOR_WIKI', 'Ссылка на вики');
 define('_XOOPS_EDITOR_SCEDITOR_WIKI_PROMPT', 'Страница вики:');
+
+// ---- scaffolded for [russian] from english/htdocs/class/xoopseditor/sceditor/language/english.php ----
+define('_XOOPS_EDITOR_SCEDITOR_MP3', 'MP3-аудио');
+define('_XOOPS_EDITOR_SCEDITOR_MP3_PROMPT', 'URL MP3 (https://.../file.mp3):');
+define('_XOOPS_EDITOR_SCEDITOR_UPLOAD_FAILED', 'Не удалось загрузить изображение:');
+define('_XOOPS_EDITOR_SCEDITOR_UPLOAD_TOOBIG', 'Изображение больше, чем допускает эта категория изображений.');

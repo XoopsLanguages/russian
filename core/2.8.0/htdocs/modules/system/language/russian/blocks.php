@@ -48,3 +48,13 @@ define('_MB_SYSTEM_REMEMBERME', 'Запомнить меня');
 define('_MB_SYSTEM_BLOCK_HEIGHT', 'Высота блока (в строках)');
 //2.7.0
 define('_MB_SYSTEM_WAITING_CONTENT_DEPRECATED', "Блок 'Ожидающий контент' устарел с версии XOOPS 2.5.11, пожалуйста, используйте модуль Waiting");
+
+// XOOPS 2.8.0
+define('_MB_SYSTEM_LANGUAGE_SWITCHER', 'Язык');
+define('_MB_SYSTEM_LANGUAGE_DISPLAY', 'Отображение языков');
+define('_MB_SYSTEM_LANGUAGE_FLAGS', 'Сетка флагов');
+define('_MB_SYSTEM_LANGUAGE_BOTH', 'Флаги и самоназвания');
+define('_MB_SYSTEM_LANGUAGE_NAMES', 'Только самоназвания');
+define('_MB_SYSTEM_LANGUAGE_DROPDOWN', 'Выпадающий список');
+define('_MB_SYSTEM_LANGUAGE_COLUMNS', 'Столбцы (1–12)');
+define('_MB_SYSTEM_LANGUAGE_SIZE', 'Ширина флага в пикселях (16–48)');

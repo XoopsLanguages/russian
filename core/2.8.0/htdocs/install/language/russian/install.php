@@ -207,3 +207,12 @@ define('_WEBSITE_CENSOR_REPLACE', 'Упс');
 // 2.7.1
 define('MISSING_REQUIRED_EXTENSIONS', 'Required PHP extensions are missing');
 define('MISSING_REQUIRED_EXTENSIONS_MSG', 'XOOPS cannot be installed because the following mandatory PHP extension(s) are not available: %s. Enable them in your PHP configuration (php.ini) and restart your web server, then reload this page.');
+
+// ---- scaffolded for [russian] from english/htdocs/install/language/english/install.php ----
+define('ADMIN_SHOW_PASSWORDS', 'Показать пароли');
+define('ADMIN_HIDE_PASSWORDS', 'Скрыть пароли');
+define('ERR_PASSWORD_CHARACTER', 'Пароль содержит недопустимый символ.');
+define('TOGGLE_NAVIGATION', 'Переключить навигацию');
+
+// XOOPS 2.8.0
+define('ERR_LIBRARIES_NOT_INSTALLED', 'Библиотеки XOOPS не установлены в этой папке: отсутствует vendor/autoload.php или библиотека XMF. Используйте релизный пакет, который их содержит, или выполните "composer install" в корневой папке исходного кода.');

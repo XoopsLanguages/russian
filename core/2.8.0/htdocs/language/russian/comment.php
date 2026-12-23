@@ -43,3 +43,6 @@ define('_CM_COMNOCOM', 'Отключить комментарии');
 define('_CM_USER', 'Имя');
 define('_CM_EMAIL', 'Электронная почта');
 define('_CM_URL', 'Веб-сайт');
+
+// ---- scaffolded for [russian] from english/htdocs/language/english/comment.php ----
+define('_CM_COMPOSTNG', 'Не удалось сохранить комментарий.');

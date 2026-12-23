@@ -71,3 +71,7 @@ define('_AM_SYSTEM_MAINTENANCE_DUMP_RECORDS', 'запись(ей)');
 define('_AM_SYSTEM_MAINTENANCE_TIPS', '<ul>
 <li>Вы можете провести базовое обслуживание XOOPS: очистку кэша, таблицы сессий и обслуживание таблиц базы данных.</li>
 </ul>');
+
+// ---- scaffolded for [russian] from english/htdocs/modules/system/language/english/admin/maintenance.php ----
+define('_AM_SYSTEM_MAINTENANCE_DUMP_DIR_UNSAFE', 'Не удалось создать или защитить каталог для дампа, поэтому дамп не был записан.');
+define('_AM_SYSTEM_MAINTENANCE_DUMP_CHMOD_FAILED', 'Дамп записан, но не удалось ограничить его права доступа владельцем (0600). Проверьте файл, прежде чем оставлять его на сервере.');

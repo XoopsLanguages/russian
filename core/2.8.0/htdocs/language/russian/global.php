@@ -287,3 +287,11 @@ if (!defined('_TEXT_DIRECTION')) {
 if (!defined('_RTL')) {
     define('_RTL', _TEXT_DIRECTION === 'rtl' ? '1' : '0');
 }
+
+// ---- scaffolded for [russian] from english/htdocs/language/english/global.php ----
+define('_SHOW_PASSWORD', 'Показать пароль');
+define('_HIDE_PASSWORD', 'Скрыть пароль');
+define('_XOBJ_ERR_LEVEL_UNREADABLE', 'Учётная запись не сохранена: не удалось прочитать её текущий уровень. Пожалуйста, повторите попытку.');
+define('_XOBJ_ERR_LEVEL_DEVICES', 'Учётная запись не активирована: не удалось забыть запомненные устройства. Пожалуйста, повторите попытку.');
+define('_XOBJ_ERR_LEVEL_CHANGED', 'Учётная запись не сохранена: её уровень тем временем был изменён кем-то другим. Перезагрузите учётную запись и повторите попытку.');
+define('_XOBJ_ERR_LEVEL_NOT_SAVED', 'Не удалось сохранить учётную запись.');

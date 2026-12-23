@@ -61,3 +61,8 @@ define('_BANNERS_NO_FLASH', 'Извините, файлы Flash (.swf) боль�
 
 //2.7.1 backfilled translations
 define('_BANNERS_LOGIN_OK', 'OK');
+
+// ---- scaffolded for [russian] from english/htdocs/language/english/banners.php ----
+define('_BANNERS_LOGOUT_CONFIRM', 'Выйти из клиентской области баннеров?');
+define('_BANNERS_LOGGED_OUT', 'Вы вышли из клиентской области баннеров.');
+define('_BANNERS_SEND_STATS_CONFIRM', 'Отправить статистику по баннеру %d на адрес электронной почты вашей учётной записи?');

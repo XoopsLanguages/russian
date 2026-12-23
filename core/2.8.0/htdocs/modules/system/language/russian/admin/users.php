@@ -149,3 +149,6 @@ define('_AM_SYSTEM_USERS_UNKNOWN_GROUP', 'Неизвестная группа');
 
 //2.7.4
 define('_AM_SYSTEM_USERS_NO_SUCH_USER', 'Такого пользователя не существует');
+
+// ---- scaffolded for [russian] from english/htdocs/modules/system/language/english/admin/users.php ----
+define('_AM_SYSTEM_USERS_INVALID_EMAIL', 'Адрес электронной почты недействителен');

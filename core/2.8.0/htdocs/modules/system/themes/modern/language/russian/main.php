@@ -129,3 +129,7 @@ define('_MODERN_MOD_LINKS', 'Ссылки');
 
 // -- Charts: Dataset Labels --
 define('_MODERN_ITEMS', 'Элементы');
+
+// ---- scaffolded for [russian] from english/htdocs/modules/system/themes/modern/language/english/main.php ----
+define('_MODERN_COMPOSER_ADVISORIES_NONE', 'Ни одно опубликованное уведомление о безопасности не относится к установленной версии (проверено через Packagist).');
+define('_MODERN_COMPOSER_ADVISORIES_UNAVAILABLE', 'Проверка уведомлений о безопасности недоступна.');

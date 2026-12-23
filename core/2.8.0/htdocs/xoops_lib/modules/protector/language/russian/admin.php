@@ -11,7 +11,7 @@ define('_AM_TH_AGENT', 'АГЕНТ');
 define('_AM_TH_TYPE', 'Тип');
 define('_AM_TH_DESCRIPTION', 'Описание');
 define('_AM_TH_BADIPS','Плохие IP-адреса<br><br><span style="font-weight:normal;">Записывайте каждый IP-адрес с новой строки<br>пустое значение означает, что все IP-адреса разрешены</span>');
-define('_AM_TH_GROUP1IPS','Разрешенные IP-адреса для группы=1<br><br><span style="font-weight:normal;">Записывайте каждый IP-адрес с новой строки.<br>192.168. означает 192.168.*<br>пустое значение означает, что все IP-адреса разрешены</span>');
+define('_AM_TH_GROUP1IPS','Разрешённые IP для группы=1<br><br><span style="font-weight:normal;">Вводите по одному адресу или префиксу на строку. Префиксы заканчиваются точкой или двоеточием (192.168. или 2001:db8:).<br>Включите свой текущий IP или оставьте поле пустым, чтобы разрешить все IP-адреса.</span>');
 define('_AM_LABEL_COMPACTLOG', 'Сжать журнал');
 define('_AM_BUTTON_COMPACTLOG', 'Сжать!');
 define('_AM_JS_COMPACTLOGCONFIRM', 'Дублирующиеся записи (IP,Тип) будут удалены');
@@ -66,3 +66,6 @@ define('_AM_ADMINSTATS_LAST_MONTH', 'Последний месяц');
 define('_AM_ADMINSTATS_LAST_WEEK', 'Последняя неделя');
 define('_AM_ADMINSTATS_LAST_DAY', 'Последний день');
 define('_AM_ADMINSTATS_LAST_HOUR', 'Последний час');
+
+// ---- scaffolded for [russian] from english/htdocs/xoops_lib/modules/protector/language/english/admin.php ----
+define('_AM_MSG_GROUP1IPSINVALID', 'Ни один из списков не сохранён. Введите допустимые адреса или префиксы для группы 1, включающие ваш текущий IP, либо оставьте поле пустым, чтобы разрешить все IP-адреса.');

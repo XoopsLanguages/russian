@@ -69,3 +69,35 @@ define('THEME_ACCOUNT_TOOLBAR', 'Панель инструментов');
 //2.7.1
 //Comment view options (used by modules/system/system_comments_controls.tpl)
 define('THEME_COMMENT_OPTIONS', 'Параметры просмотра комментариев');
+
+// XOOPS 2.8.0
+define('THEME_TOOLBAR_SHOW_BLOCK_EDIT', 'Редактирование блоков');
+define('THEME_TOOLBAR_EDIT_THIS_BLOCK', 'Редактировать этот блок');
+define('THEME_TOOLBAR_SETTINGS', 'Настройки');
+define('THEME_TOOLBAR_CONTROL_PANEL', 'Панель управления');
+define('THEME_TOOLBAR_SYSTEM_CONFIG', 'Конфигурация системы');
+define('THEME_TOOLBAR_PREFERENCES', 'Параметры');
+define('THEME_TOOLBAR_SYSTEM_MODULE', 'Системный модуль');
+define('THEME_TOOLBAR_GENERAL_SETTINGS', 'Общие настройки');
+define('THEME_TOOLBAR_MENUS', 'Меню');
+define('THEME_TOOLBAR_LANGUAGES', 'Языки');
+define('THEME_TOOLBAR_TOOLS', 'Инструменты');
+define('THEME_TOOLBAR_SYSTEM_OPTIONS', 'Параметры системы');
+define('THEME_TOOLBAR_MODULES', 'Модули');
+define('THEME_TOOLBAR_BLOCKS', 'Блоки');
+define('THEME_TOOLBAR_TEMPLATES', 'Шаблоны');
+define('THEME_TOOLBAR_MAINTENANCE', 'Обслуживание');
+define('THEME_TOOLBAR_DEBUGMODE', 'Режим отладки');
+define('THEME_TOOLBAR_THIS_MODULE', 'Этот модуль');
+define('THEME_TOOLBAR_USER_TOOLS', 'Пользователь');
+define('THEME_TOOLBAR_USERS', 'Пользователи');
+define('THEME_TOOLBAR_GROUPS', 'Группы');
+define('THEME_TOOLBAR_RANKS', 'Звания');
+define('THEME_TOOLBAR_FIND', 'Поиск');
+define('THEME_TOOLBAR_MAIL', 'Почта');
+define('THEME_TOOLBAR_COMMENTS', 'Комментарии');
+define('THEME_TOOLBAR_IMAGE_TOOLS', 'Изображение');
+define('THEME_TOOLBAR_IMAGES', 'Изображения');
+define('THEME_TOOLBAR_AVATARS', 'Аватары');
+define('THEME_TOOLBAR_SMILIES', 'Смайлики');
+define('THEME_TOOLBAR_BANNERS', 'Баннеры');
