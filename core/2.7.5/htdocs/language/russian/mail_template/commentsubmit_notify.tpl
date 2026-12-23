@@ -14,6 +14,6 @@
 
 Пожалуйста, не отвечайте на это сообщение.
 -----------
-{SITENAME} ({SITEURL})
+{X_SITENAME} ({X_SITEURL})
 вебмастер
-{ADMINMAIL}
+{X_ADMINMAIL}
